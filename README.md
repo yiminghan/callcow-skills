@@ -8,9 +8,23 @@ A collection of agent skills for [CallCow](https://www.callcow.ai) — AI-powere
 
 Make AI phone calls via the CallCow API. Provide a prompt describing what the call should do, and CallCow handles the rest.
 
-## Usage
+## Installation
 
-Each skill folder contains an instruction file (e.g. `AGENT_CALL_SKILL.md`) that can be loaded into any AI agent or coding assistant as context. The skill file describes setup, API usage, and prompt guidelines.
+```bash
+npx skills add https://github.com/yiminghan/callcow-skills --skill agent-call
+```
+
+This installs the `agent-call` skill into your project so your AI agent can make phone calls via CallCow.
+
+### Available skills
+
+| Skill | Description |
+| ----- | ----------- |
+| `agent-call` | Make AI phone calls via the CallCow API |
+
+```bash
+npx skills add https://github.com/yiminghan/callcow-skills --skill agent-call
+```
 
 ## License
 

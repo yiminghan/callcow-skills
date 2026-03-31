@@ -11,19 +11,19 @@ Make AI phone calls via the CallCow API. Provide a prompt describing what the ca
 ## Installation
 
 ```bash
-npx skills add https://github.com/yiminghan/callcow-skills --skill agent-call
+npx skills add https://github.com/yiminghan/callcow-skills --skill agent-calling
 ```
 
 This installs the `agent-call` skill into your project so your AI agent can make phone calls via CallCow.
 
 ### Available skills
 
-| Skill | Description |
-| ----- | ----------- |
+| Skill        | Description                             |
+| ------------ | --------------------------------------- |
 | `agent-call` | Make AI phone calls via the CallCow API |
 
 ```bash
-npx skills add https://github.com/yiminghan/callcow-skills --skill agent-call
+npx skills add https://github.com/yiminghan/callcow-skills --skill agent-calling
 ```
 
 ## License

@@ -1,5 +1,5 @@
 ---
-name: callcow-agent-calling
+name: agent-calling
 description: Make AI phone calls via CallCow. Provide a prompt and a phone number, and CallCow generates a workflow, places the call, and returns results.
 tags: ai, phone-calls, voice, automation, api
 ---
